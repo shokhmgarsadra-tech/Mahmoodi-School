@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دانلود کتاب‌های درسی - دبستان شاهد شهیده معصومه محمودی</title>
+
+    <!-- FontAwesome Icons & Vazirmatn Font -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+
+    <style>
+        :root {
+            --primary: #4ECDC4;
+            --primary-dark: #36B0A8;
+            --secondary: #FF6B6B;
+            --accent: #FFE66D;
+            --dark: #2C3E50;
+            --white: #FFFFFF;
+            --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        body {
+            background-color: #f7fafd;
+            /* پالت رنگی جدید المان‌های بک‌گراند: بنفش، نارنجی، فیروزه‌ای و سبز */
+            background-image:
+                radial-gradient(rgba(108, 99, 255, 0.2) 2px, transparent 2px),
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 100 100'%3E%3Cpath d='M20 30 L30 10 L40 30 Z' fill='none' stroke='%23FF9F43' stroke-width='2' opacity='0.55'/%3E%3Crect x='65' y='65' width='15' height='15' rx='3' fill='none' stroke='%236C63FF' stroke-width='2' opacity='0.5'/%3E%3Ccircle cx='75' cy='25' r='6' fill='none' stroke='%2300D2D3' stroke-width='2' opacity='0.55'/%3E%3Cpath d='M15 75 L35 75 M25 65 L25 85' stroke='%2310AC84' stroke-width='2' opacity='0.45'/%3E%3C/svg%3E");
+            background-size: 45px 45px, 130px 130px;
+            background-attachment: fixed;
+            color: var(--dark);
+            padding: 2.5rem 1rem;
+            min-height: 100vh;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        /* دکمه بازگشت */
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 800;
+            background: var(--white);
+            padding: 10px 22px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateX(5px);
+            border-color: var(--primary-dark);
+        }
+
+        /* عنوان اصلی */
+        .header-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .header-title h1 {
+            font-size: 2rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .header-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(8px);
+            padding: 1.5rem 2rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+            border: 2px solid #ffffff;
+        }
+
+        /* لیست پایه تحصیلی (آکاردئون) */
+        .grades-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .grade-item {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 2px solid #ffffff;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .grade-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.4rem 1.8rem;
+            cursor: pointer;
+            user-select: none;
+            transition: var(--transition);
+        }
+
+        .grade-header:hover {
+            background-color: #fafafa;
+        }
+
+        .grade-info {
+            display: flex;
+            align-items: center;
+            gap: 1.2rem;
+        }
+
+        .grade-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: #e0f7fa;
+            color: var(--primary-dark);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            transition: var(--transition);
+        }
+
+        .grade-item.active .grade-icon {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+
+        .grade-title {
+            font-size: 1.25rem;
+            font-weight: 800;
+        }
+
+        .arrow-icon {
+            font-size: 1.1rem;
+            color: #b0bec5;
+            transition: transform 0.3s ease;
+        }
+
+        .grade-item.active .arrow-icon {
+            transform: rotate(-90deg);
+            color: var(--secondary);
+        }
+
+        /* بخش دروس (کشویی) */
+        .subjects-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0, 1, 0, 1);
+            background-color: #fcfdfe;
+            border-top: 1px solid #f0f4f8;
+        }
+
+        .grade-item.active .subjects-menu {
+            max-height: 600px;
+            /* فضای کافی برای باز شدن آکاردئون */
+            transition: max-height 0.4s ease-in-out;
+        }
+
+        .subjects-grid {
+            padding: 1.2rem 1.8rem 1.8rem;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.9rem;
+        }
+
+        /* لینک دانلود PDF دروس */
+        .subject-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.8rem 1.2rem;
+            background: var(--white);
+            border: 1.5rem;
+            border: 1px solid #eef2f6;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .subject-link i {
+            color: var(--secondary);
+            font-size: 1.1rem;
+        }
+
+        .subject-link:hover {
+            border-color: var(--primary);
+            background-color: #f0fdfc;
+            transform: translateY(-2px);
+            color: var(--primary-dark);
+        }
+
+        @media (max-width: 600px) {
+            .subjects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- دکمه بازگشت -->
+        <a href="index.html" class="back-btn">
+            <i class="fa-solid fa-arrow-right"></i> بازگشت به صفحه اصلی
+        </a>
+
+        <!-- عنوان اصلی -->
+        <div class="header-title">
+            <h1>انتخاب پایه و دانلود کتاب‌ها:</h1>
+            <p>جهت مشاهده و دریافت پی‌دی‌اف (PDF) کتاب‌های درسی پایه مورد نظر را انتخاب کنید</p>
+        </div>
+
+        <!-- آکاردئون پایه‌ها -->
+        <div class="grades-list">
+
+            <!-- پایه چهارم -->
+            <div class="grade-item">
+                <div class="grade-header" onclick="toggleGrade(this)">
+                    <div class="grade-info">
+                        <div class="grade-icon">
+                            <i class="fa-solid fa-shapes"></i>
+                        </div>
+                        <span class="grade-title">پایه چهارم</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-left arrow-icon"></i>
+                </div>
+                <div class="subjects-menu">
+                    <div class="subjects-grid">
+                        <a href="riazy4.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-calculator"></i> ریاضی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="olom4.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-flask"></i> علوم تجربی</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="farsi4.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-book-open"></i> فارسی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="negaresh4.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-book-open"></i> نگارش فارسی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="ejtemaey4.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-earth-americas"></i> مطالعات اجتماعی</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="quran4.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-book-quran"></i> قرآن کریم</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="hedie4.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-hands-praying"></i> هدیه‌های آسمان</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- پایه پنجم -->
+            <div class="grade-item">
+                <div class="grade-header" onclick="toggleGrade(this)">
+                    <div class="grade-info">
+                        <div class="grade-icon">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <span class="grade-title">پایه پنجم</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-left arrow-icon"></i>
+                </div>
+                <div class="subjects-menu">
+                    <div class="subjects-grid">
+                        <a href="riazy5.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-calculator"></i> ریاضی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="olom5.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-flask"></i> علوم تجربی</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="farsi5.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-book-open"></i> فارسی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="negaresh5.pdf" target="_blank" download class="subject-link">
+                            <span><i class="fa-solid fa-book-open"></i> نگارش فارسی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="ejtemaey5.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-earth-americas"></i> مطالعات اجتماعی</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="quran5.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-book-quran"></i> قرآن کریم</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="hedie5.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-hands-praying"></i> هدیه‌های آسمان</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- پایه ششم -->
+            <div class="grade-item">
+                <div class="grade-header" onclick="toggleGrade(this)">
+                    <div class="grade-info">
+                        <div class="grade-icon">
+                            <i class="fa-solid fa-flask-vial"></i>
+                        </div>
+                        <span class="grade-title">پایه ششم</span>
+                    </div>
+                    <i class="fa-solid fa-chevron-left arrow-icon"></i>
+                </div>
+                <div class="subjects-menu">
+                    <div class="subjects-grid">
+                        <a href="riazy6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-calculator"></i> ریاضی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="olom6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-flask"></i> علوم تجربی</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="farsi6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-book-open"></i> فارسی </span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="ejtemaey6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-earth-americas"></i> مطالعات اجتماعی</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="quran6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-book-quran"></i> قرآن کریم</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="hedie6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-hands-praying"></i> هدیه‌های آسمان</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="fanavari6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-laptop-code"></i> کار و فناوری</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                        <a href="tafakor6.pdf" target="_blank" class="subject-link">
+                            <span><i class="fa-solid fa-brain"></i> تفکر و پژوهش</span>
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- اسکریپت ساده برای باز و بسته‌شدن آکاردئون -->
+    <script>
+        function toggleGrade(element) {
+            const parent = element.parentElement;
+
+            // بستن سایر پایه‌های باز شده
+            document.querySelectorAll('.grade-item').forEach(item => {
+                if (item !== parent) {
+                    item.classList.remove('active');
+                }
+            });
+
+            // باز یا بسته کردن پایه کلیک‌شده
+            parent.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
