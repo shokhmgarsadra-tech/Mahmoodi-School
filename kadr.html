@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>کادر اجرایی - دبستان شاهد شهیده معصومه محمودی</title>
+
+    <!-- FontAwesome Icons & Vazirmatn Font -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+
+    <style>
+        :root {
+            --primary: #4ECDC4;
+            --primary-dark: #36B0A8;
+            --secondary: #FF6B6B;
+            --accent: #FFE66D;
+            --dark: #2C3E50;
+            --white: #FFFFFF;
+            --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+
+        body {
+            /* پس‌زمینه با الگوی برداری المان‌های ریز آموزشی */
+            background-color: #f4f8fb;
+            background-image:
+                radial-gradient(rgba(78, 205, 196, 0.15) 2px, transparent 2px),
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 100 100'%3E%3Cpath d='M10 20 L20 10 L30 20 Z' fill='none' stroke='%23FF6B6B' stroke-width='1.5' opacity='0.25'/%3E%3Ccircle cx='70' cy='30' r='6' fill='none' stroke='%234ECDC4' stroke-width='1.5' opacity='0.3'/%3E%3Cpath d='M80 70 L90 80 M90 70 L80 80' stroke='%23FFE66D' stroke-width='2' opacity='0.4'/%3E%3Cpath d='M20 75 Q25 65 30 75 T40 75' fill='none' stroke='%232C3E50' stroke-width='1.5' opacity='0.2'/%3E%3C/svg%3E");
+            background-size: 40px 40px, 120px 120px;
+            background-position: 0 0, 0 0;
+            background-attachment: fixed;
+            color: var(--dark);
+            padding: 2.5rem 1rem;
+            min-height: 100vh;
+            direction: rtl;
+        }
+
+        /* استایل ظریف، جمع‌وجور و گرد برای سمت‌ها */
+        .role {
+            display: inline-block;
+            font-size: 0.8rem;
+            /* سایز فونت کوچک و مرتب */
+            font-weight: 700;
+            padding: 3px 14px;
+            /* پدینگ کم برای کوچک ماندن کادر */
+            border-radius: 50px;
+            /* گوشه‌های کاملاً گرد و کپسولی */
+            margin-top: 6px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+        }
+
+        /* رنگ اختصاصی مدیر (بنفش) */
+        .level-principal .role {
+            background-color: #f0f0ff;
+            color: #6C63FF;
+            border: 1px solid #dcd7ff;
+        }
+
+        /* رنگ اختصاصی معاونین (فیروزه‌ای) */
+        .level-deputies .role {
+            background-color: #e6fffa;
+            color: #00A896;
+            border: 1px solid #b2f5ea;
+        }
+
+        /* رنگ اختصاصی سرایدار (سبز) */
+        .level-staff .role {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border: 1px solid #c8e6c9;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* دکمه بازگشت */
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 800;
+            background: var(--white);
+            padding: 10px 22px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateX(5px);
+            border-color: var(--primary-dark);
+        }
+
+        /* عنوان صفحه */
+        .header-title {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .header-title h1 {
+            font-size: 2.2rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-title p {
+            color: #546e7a;
+            font-size: 1.15rem;
+            font-weight: 500;
+        }
+
+        /* استایل پایه کارت‌ها */
+        .card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 1.8rem 1.5rem;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        /* فریم گرد عکس/آیکون */
+        .avatar-box {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin: 0 auto 1.2rem;
+            padding: 4px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .avatar-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--primary-dark);
+        }
+
+        .name {
+            font-size: 1.3rem;
+            font-weight: 800;
+            margin-bottom: 0.4rem;
+            color: var(--dark);
+        }
+
+        /* سطح ۱: مدیریت */
+        .level-principal {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .level-principal .card {
+            width: 100%;
+            max-width: 400px;
+            background: #ffffff;
+            border-color: var(--primary);
+        }
+
+        .level-principal .avatar-box {
+            width: 115px;
+            height: 115px;
+            background: linear-gradient(135deg, var(--secondary), var(--accent));
+        }
+
+        /* سطح ۲: معاونین */
+        .level-deputies {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.8rem;
+            margin-bottom: 3rem;
+        }
+
+        /* سطح ۳: سرایدار */
+        .level-staff {
+            display: flex;
+            justify-content: center;
+        }
+
+        .level-staff .card {
+            width: 100%;
+            max-width: 340px;
+        }
+
+        .level-staff .role {
+            background-color: #fff8e1;
+            color: #f57c00;
+        }
+
+        /* واکنش‌گرایی موبایل */
+        @media (max-width: 850px) {
+            .level-deputies {
+                grid-template-columns: 1fr;
+            }
+
+            .header-title h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- دکمه بازگشت به صفحه اصلی -->
+        <a href="index.html" class="back-btn">
+            <i class="fa-solid fa-arrow-right"></i> بازگشت به صفحه اصلی
+        </a>
+
+        <!-- عنوان صفحه -->
+        <div class="header-title">
+            <h1>کادر اجرایی مدرسه</h1>
+            <p>دبستان شاهد شهیده معصومه محمودی</p>
+        </div>
+
+        <!-- سطح ۱: مدیریت -->
+        <div class="level-principal">
+            <div class="card">
+                <div class="avatar-box">
+                    <!-- جایگزین کردن عکس: آدرس تصویر را در src قرار دهید -->
+                    <img src="images/miri.jpg" alt="معصومه میری" class="avatar-img"
+                        onerror="this.remove(); this.parentElement.innerHTML='<div class=\'avatar-img\'><i class=\'fa-solid fa-user-tie\'></i></div>'">
+                </div>
+                <div class="name">معصومه میری</div>
+                <div class="role">مدیر مدرسه</div>
+            </div>
+        </div>
+
+        <!-- سطح ۲: معاونین -->
+        <div class="level-deputies">
+            <div class="card">
+                <div class="avatar-box">
+                    <img src="images/abbasi.jpg" alt="مرضیه محمدی" class="avatar-img"
+                        onerror="this.remove(); this.parentElement.innerHTML='<div class=\'avatar-img\'><i class=\'fa-solid fa-graduation-cap\'></i></div>'">
+                </div>
+                <div class="name">مرضیه محمدی</div>
+                <div class="role">معاون آموزشی</div>
+            </div>
+
+            <div class="card">
+                <div class="avatar-box">
+                    <img src="images/kargar.jpg" alt="بتول کارگر" class="avatar-img"
+                        onerror="this.remove(); this.parentElement.innerHTML='<div class=\'avatar-img\'><i class=\'fa-solid fa-heart-pulse\'></i></div>'">
+                </div>
+                <div class="name">بتول کارگر</div>
+                <div class="role">معاون پرورشی</div>
+            </div>
+
+            <div class="card">
+                <div class="avatar-box">
+                    <img src="images/tahan.jpg" alt="زهره طحان" class="avatar-img"
+                        onerror="this.remove(); this.parentElement.innerHTML='<div class=\'avatar-img\'><i class=\'fa-solid fa-list-check\'></i></div>'">
+                </div>
+                <div class="name">زهره طحان</div>
+                <div class="role">معاون اجرایی</div>
+            </div>
+        </div>
+
+        <!-- سطح ۳: سرایدار -->
+        <div class="level-staff">
+            <div class="card">
+                <div class="avatar-box">
+                    <img src="images/nesaee.jpg" alt="حسین نسایی" class="avatar-img"
+                        onerror="this.remove(); this.parentElement.innerHTML='<div class=\'avatar-img\'><i class=\'fa-solid fa-key\'></i></div>'">
+                </div>
+                <div class="name">حسین نسایی</div>
+                <div class="role">کادر خدمات و سرایدار</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
