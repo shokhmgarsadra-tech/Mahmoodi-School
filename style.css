@@ -27,6 +27,247 @@
     padding: 0;
 }
 
+/* =========================================================
+   تنظیمات پایه و واکنش‌گرای مشترک برای همه صفحات سایت
+   ========================================================= */
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img, svg, iframe, video {
+    max-width: 100%;
+    height: auto;
+}
+
+/* جلوگیری از سرریز متن‌های طولانی یا لینک‌ها در موبایل */
+p, h1, h2, h3, h4, a, span, li {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+/* ---------------------------------------------------------
+   ۱. مانیتورهای عریض (1440px به بالا)
+   --------------------------------------------------------- */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+/* ---------------------------------------------------------
+   ۲. تبلت و لپ‌تاپ‌های کوچک (تا 1024px)
+   --------------------------------------------------------- */
+@media (max-width: 1024px) {
+    body {
+        background-attachment: scroll !important; /* جلوگیری از پرش بک‌گراند در موبایل/تبلت */
+        padding: 1.5rem 1rem;
+    }
+
+    .container {
+        width: 100%;
+        padding-inline: 0.5rem;
+    }
+
+    /* صفحه اصلی (index.html) - هدر و منو */
+    .nav-links, .icon-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.65rem;
+    }
+
+    /* گریدها در teachers.html و kadr.html */
+    .teachers-grid,
+    .kadr-grid,
+    .staff-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 1.1rem;
+    }
+
+    /* گرید کارت‌های افتخارات در eftekhar.html */
+    .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 1.1rem;
+    }
+
+    /* باکس‌های اصلی */
+    .grade-section,
+    .grade-group,
+    .section-box,
+    .accordion-item {
+        padding: 1.4rem;
+    }
+}
+
+/* ---------------------------------------------------------
+   ۳. گوشی‌های موبایل (تا 640px)
+   --------------------------------------------------------- */
+@media (max-width: 640px) {
+    body {
+        padding: 1rem 0.75rem;
+    }
+
+    /* دکمه بازگشت به صفحه اصلی در صفحات داخلی */
+    .back-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.75rem 1rem;
+        margin-bottom: 1.25rem;
+        font-size: 0.95rem;
+    }
+
+    /* عنوان‌های اصلی */
+    header h1,
+    .header-title h1 {
+        font-size: 1.45rem !important;
+        line-height: 1.5;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    header p,
+    .header-title p {
+        font-size: 0.95rem !important;
+    }
+
+    .header-title,
+    .section-box,
+    .grade-section,
+    .grade-group {
+        padding: 1.15rem !important;
+        margin-bottom: 1.4rem !important;
+        border-radius: 16px !important;
+    }
+
+    /* index.html: هدر و منوی آیکونی */
+    header, .navbar {
+        flex-direction: column;
+        gap: 0.85rem;
+        text-align: center;
+    }
+
+    .nav-links, .icon-menu {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .icon-link {
+        width: 44px;
+        height: 44px;
+        font-size: 1.1rem;
+    }
+
+    /* مخفی کردن تولتیپ‌های شناور در موبایل برای جلوگیری از تداخل لمسی */
+    .icon-link::after,
+    .icon-link::before {
+        display: none !important;
+    }
+
+    /* نقشه نشان در index.html */
+    iframe[src*="neshan"],
+    .map-container iframe {
+        width: 100% !important;
+        height: 280px !important;
+        border-radius: 14px;
+    }
+
+    /* teachers.html: تک‌ستونه کردن کارت معلمان با چیدمان طبیعی راست‌به‌چپ */
+    .teachers-grid,
+    .kadr-grid,
+    .staff-grid {
+        grid-template-columns: 1fr !important;
+        direction: rtl !important;
+        gap: 0.9rem;
+    }
+
+    .teacher-card {
+        padding: 1.1rem;
+    }
+
+    .teacher-avatar {
+        width: 72px;
+        height: 72px;
+        font-size: 1.8rem;
+    }
+
+    /* eftekhar.html: تک‌ستونه کردن کارت افتخارات و کوچک کردن تگ اسامی */
+    .cards-grid {
+        grid-template-columns: 1fr !important;
+        gap: 0.9rem;
+    }
+
+    .section-header {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .section-header h2 {
+        font-size: 1.12rem;
+        line-height: 1.5;
+    }
+
+    .honor-card {
+        padding: 1.05rem;
+    }
+
+    .students-tags {
+        gap: 6px;
+    }
+
+    .student-tag {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+
+    /* amoozesh.html: کتابخانه دیجیتال و دکمه‌های دانلود PDF */
+    .accordion-header,
+    .accordion-btn {
+        font-size: 1rem;
+        padding: 0.9rem 1rem;
+    }
+
+    .book-item,
+    .pdf-item,
+    .download-row {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        gap: 0.75rem;
+    }
+
+    .download-btn,
+    a[download] {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ---------------------------------------------------------
+   ۴. گوشی‌های خیلی کوچک (تا 380px)
+   --------------------------------------------------------- */
+@media (max-width: 380px) {
+    body {
+        padding: 0.75rem 0.5rem;
+    }
+
+    header h1,
+    .header-title h1 {
+        font-size: 1.25rem !important;
+    }
+
+    .teacher-badge,
+    .rank-badge,
+    .year-badge {
+        font-size: 0.78rem;
+        padding: 4px 10px;
+    }
+}
+
+
 body {
     font-family: 'Vazirmatn', sans-serif;
     background-color: var(--light);
