@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>افتخارات و درخشش‌ها - دبستان شاهد شهیده معصومه محمودی</title>
+
+    <!-- FontAwesome Icons & Vazirmatn Font -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+
+    <style>
+        :root {
+            --dark: #0F172A;
+            --white: #FFFFFF;
+            --primary: #4F46E5;
+            --gold: #D97706;
+            --gold-bg: #FEF3C7;
+            --silver: #475569;
+            --silver-bg: #F1F5F9;
+            --bronze: #B45309;
+            --bronze-bg: #FFEDD5;
+            --shadow-card: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+            --shadow-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Vazirmatn', sans-serif !important;
+        }
+
+        /* بک‌گراند پویا با المان‌های هندسی آموزشی غیرتکراری */
+        body {
+            background-color: #f7fafd;
+            background-image:
+                radial-gradient(rgba(108, 99, 255, 0.18) 2px, transparent 2px),
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpath d='M20 50 L35 35 L45 45 L30 60 Z M15 65 L20 50 L30 60 Z' fill='none' stroke='%23FF9F43' stroke-width='2' stroke-linejoin='round' opacity='0.5'/%3E%3Cpolygon points='120,20 135,28 135,45 120,53 105,45 105,28' fill='none' stroke='%236C63FF' stroke-width='2' opacity='0.45'/%3E%3Cpolygon points='40,120 43,128 52,128 45,133 47,142 40,136 33,142 35,133 28,128 37,128' fill='none' stroke='%2300D2D3' stroke-width='2' opacity='0.5'/%3E%3Cpath d='M110 120 Q125 115 140 120 L140 140 Q125 135 110 140 Z M110 120 Q95 115 80 120 L80 140 Q95 135 110 140 Z' fill='none' stroke='%2310AC84' stroke-width='2' opacity='0.45'/%3E%3C/svg%3E");
+            background-size: 40px 40px, 160px 160px;
+            background-attachment: fixed;
+            color: var(--dark);
+            padding: 2.5rem 1rem;
+            min-height: 100vh;
+            direction: rtl;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        /* دکمه بازگشت */
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 2rem;
+            text-decoration: none;
+            color: #0F172A;
+            font-weight: 700;
+            background: var(--white);
+            padding: 12px 24px;
+            border-radius: 50px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid #CBD5E1;
+        }
+
+        .back-btn:hover {
+            background: #0EA5E9;
+            color: var(--white);
+            transform: translateX(5px);
+            border-color: #0284C7;
+        }
+
+        /* هدر اصلی */
+        .header-title {
+            text-align: center;
+            margin-bottom: 3.5rem;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 2.2rem 1.5rem;
+            border-radius: 24px;
+            box-shadow: var(--shadow-card);
+            border: 2px solid #FFFFFF;
+        }
+
+        .header-title h1 {
+            font-size: 2.2rem;
+            color: #0F172A;
+            margin-bottom: 0.6rem;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .header-title .year-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #4F46E5, #6366F1);
+            color: var(--white);
+            padding: 6px 18px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-top: 0.8rem;
+        }
+
+        /* بخش‌های اصلی */
+        .section-box {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(6px);
+            border-radius: 24px;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            box-shadow: var(--shadow-card);
+            border: 2px solid #FFFFFF;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 1.8rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid #E2E8F0;
+        }
+
+        .section-header i {
+            font-size: 1.8rem;
+            color: var(--primary);
+        }
+
+        .section-header h2 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #0F172A;
+        }
+
+        /* گرید کارت‌ها */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* کارت تکی افتخار */
+        .honor-card {
+            background: #FFFFFF;
+            border-radius: 18px;
+            padding: 1.5rem;
+            border: 2px solid #E2E8F0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.03);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .honor-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: #C7D2FE;
+        }
+
+        .rank-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 0.88rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            width: fit-content;
+        }
+
+        .rank-1 {
+            background-color: var(--gold-bg);
+            color: var(--gold);
+            border: 1px solid #FDE68A;
+        }
+
+        .rank-2 {
+            background-color: var(--silver-bg);
+            color: var(--silver);
+            border: 1px solid #CBD5E1;
+        }
+
+        .rank-3 {
+            background-color: var(--bronze-bg);
+            color: var(--bronze);
+            border: 1px solid #FFEDD5;
+        }
+
+        .rank-special {
+            background-color: #EEF2FF;
+            color: #4F46E5;
+            border: 1px solid #C7D2FE;
+        }
+
+        .honor-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #1E293B;
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+        }
+
+        .honor-details {
+            font-size: 0.95rem;
+            color: #475569;
+            line-height: 1.7;
+            background: #F8FAFC;
+            padding: 0.8rem 1rem;
+            border-radius: 12px;
+            border-right: 4px solid var(--primary);
+        }
+
+        /* لیست دانش‌آموزان */
+        .students-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 1rem;
+        }
+
+        .student-tag {
+            background: #F1F5F9;
+            color: #334155;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            border: 1px solid #E2E8F0;
+        }
+
+        .student-tag.gold-tag {
+            background: #FEF3C7;
+            color: #92400E;
+            border-color: #FDE68A;
+        }
+
+        /* پاسخ‌گویی در موبایل */
+        @media (max-width: 768px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header-title h1 {
+                font-size: 1.6rem;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- دکمه بازگشت -->
+        <a href="index.html" class="back-btn">
+            <i class="fa-solid fa-arrow-right"></i> بازگشت به صفحه اصلی
+        </a>
+
+        <!-- هدر اصلی -->
+        <div class="header-title">
+            <h1>
+                <i class="fa-solid fa-trophy" style="color: #F59E0B;"></i>
+                درخشش دانش‌آموزان
+            </h1>
+            <p>دبستان شاهد شهیده معصومه محمودی</p>
+            <span class="year-badge"><i class="fa-solid fa-calendar-days"></i> سال تحصیلی ۱۴۰۴ - ۱۴۰۵</span>
+        </div>
+
+        <!-- ۱. قبولی‌های سمپاد -->
+        <div class="section-box">
+            <div class="section-header">
+                <i class="fa-solid fa-graduation-cap" style="color: #4F46E5;"></i>
+                <h2>قبولی‌های آزمون استعدادهای درخشان (سمپاد)</h2>
+            </div>
+            <p style="margin-bottom: 1rem; color: #64748B; font-weight: 600;">افتخارآفرینان ورود به مدارس تیزهوشان:</p>
+            <div class="students-tags">
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> یسنا دلیری</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> یکتا دلیری</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> حنانه خراشادی زاده</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> پرنیان عباسی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> نرگس سادات حسینی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> فاطمه احمد آبادی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> کوثر محمدپور</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> محدثه غلامزاده</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> یسنا خسروی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> نازنین زهرا زنگویی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> الینا ملایی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> فاطمه ابراهیمی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> مهرسا رمضانی</span>
+                <span class="student-tag gold-tag"><i class="fa-solid fa-star"></i> مهرناز رمضانی</span>
+            </div>
+        </div>
+
+        <!-- ۲. مسابقات قرآنی و نماز -->
+        <div class="section-box">
+            <div class="section-header">
+                <i class="fa-solid fa-book-quran" style="color: #10B981;"></i>
+                <h2>مسابقات قرآنی و نماز</h2>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <span class="rank-badge rank-1" style="font-size: 1rem;"><i class="fa-solid fa-crown"></i> رتبه ممتاز
+                    کشوری در مسابقه درس‌هایی از قرآن</span>
+                <div class="students-tags" style="margin-top: 1rem;">
+                    <span class="student-tag">بهار براتی</span><span class="student-tag">نرجس کریمی</span><span
+                        class="student-tag">نازنین زهرا نوری</span><span class="student-tag">ریحانه طحان</span><span
+                        class="student-tag">فرشته عباسیان</span><span class="student-tag">فاطمه تسنیم اصغری</span><span
+                        class="student-tag">فریماه عشقی</span><span class="student-tag">نیایش براتی</span><span
+                        class="student-tag">زینب کاوسی</span><span class="student-tag">رضوانه علی‌آبادی</span><span
+                        class="student-tag">زهرا عباسی</span><span class="student-tag">محدثه سادات عبدالهی</span><span
+                        class="student-tag">فاطمه زهرا مشمول</span><span class="student-tag">پرنیان عباسی</span><span
+                        class="student-tag">یسنا خسروی</span><span class="student-tag">اسرا روانجو</span><span
+                        class="student-tag">فاطمه زهرا رمضانی</span><span class="student-tag">بیتا اکبری</span><span
+                        class="student-tag">مطهره غفوری</span><span class="student-tag">ریحانه یعقوب پور</span><span
+                        class="student-tag">ریحانه گلنارکار</span><span class="student-tag">حسنیه سادات
+                        قطبانی</span><span class="student-tag">ضحی اشرفی</span><span class="student-tag">مبینا
+                        مقیمی</span><span class="student-tag">فرناز حسینی</span><span class="student-tag">الناز
+                        اکبری</span><span class="student-tag">زهرا رضایی</span><span class="student-tag">فاطمه
+                        یوسفی</span><span class="student-tag">ریحانه راشدی فر</span><span class="student-tag">فاطمه عذرا
+                        طحان</span><span class="student-tag">مائده سادات هاشم‌آبادی</span><span class="student-tag">محیا
+                        مرادی</span><span class="student-tag">پریا امیری نژاد</span><span class="student-tag">ساجده
+                        امیرآبادی</span><span class="student-tag">کوثر محمدپور</span><span class="student-tag">کیمیا
+                        بخشی</span><span class="student-tag">محیا محسن زاده</span><span class="student-tag">غزل
+                        حیدری</span><span class="student-tag">کوثر مرادی</span><span class="student-tag">فاطمه
+                        حسینی</span><span class="student-tag">بهاره عباسی</span><span class="student-tag">فاطمه کمالی
+                        راد</span><span class="student-tag">الینا ملایی</span><span class="student-tag">حلما
+                        نصیری</span>
+                </div>
+            </div>
+
+            <div class="cards-grid">
+                <!-- اضافه شدن کوثر محمدپور -->
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم شهرستان</span>
+                    <h3 class="honor-title">رشته حفظ قرآن کریم</h3>
+                    <div class="honor-details">کوثر محمدپور</div>
+                </div>
+                <!-- انتقال جشنواره نور چشم به این بخش -->
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">جشنواره نورچشم (نقاشی گواش)</h3>
+                    <div class="honor-details">سوگند عباسپور</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">جشنواره نورچشم (نقاشی همگانی)</h3>
+                    <div class="honor-details">دانش‌آموزان کلاس ۵۰۲ | مربیان: خانم اسماعیلی و خانم رضوی</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ۳. جشنواره پرسش مهر -->
+        <div class="section-box">
+            <div class="section-header">
+                <i class="fa-solid fa-pen-nib" style="color: #6366F1;"></i>
+                <h2>جشنواره پرسش مهر</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">پاسخ مهر</h3>
+                    <div class="honor-details">مبینا قسطچی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">انشای مهر</h3>
+                    <div class="honor-details">غزل حیدری</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">انشای مهر</h3>
+                    <div class="honor-details">مشکات مرادی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">نقاشی پرسش مهر</h3>
+                    <div class="honor-details">ریحانه طحان</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">پاسخ مهر</h3>
+                    <div class="honor-details">ملیکا کیخا</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-3"><i class="fa-solid fa-medal"></i> رتبه سوم</span>
+                    <h3 class="honor-title">نقاشی پرسش مهر</h3>
+                    <div class="honor-details">فائزه سورگی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-3"><i class="fa-solid fa-medal"></i> رتبه سوم</span>
+                    <h3 class="honor-title">پاسخ مهر</h3>
+                    <div class="honor-details">یکتا علی‌نژاد</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ۴. جشنواره فرهنگی هنری امید فردا (گروهی) -->
+        <div class="section-box">
+            <div class="section-header">
+                <i class="fa-solid fa-users" style="color: #0D9488;"></i>
+                <h2>جشنواره فرهنگی هنری امید فردا - رشته‌های گروهی</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="honor-card">
+                    <div>
+                        <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول استانی</span>
+                        <h3 class="honor-title">سرود همگانی</h3>
+                    </div>
+                    <div class="honor-details">با تشکر از تمامی دانش‌آموزان هنرمند دبستان</div>
+                </div>
+                <div class="honor-card">
+                    <div>
+                        <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول استانی</span>
+                        <h3 class="honor-title">سرود محلی</h3>
+                    </div>
+                    <div class="honor-details">دانش‌آموزان کلاس ۶۰۱ | مربی: سرکار خانم ملایی</div>
+                </div>
+                <div class="honor-card">
+                    <div>
+                        <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول استانی</span>
+                        <h3 class="honor-title">نقاشی همگانی</h3>
+                    </div>
+                    <div class="honor-details">کلاس‌های ۶۰۱، ۵۰۲ و ۵۰۴ | مربیان: خانم‌ها رضوی، جعفری، اسماعیلی و محمودی
+                    </div>
+                </div>
+                <div class="honor-card">
+                    <div>
+                        <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                        <h3 class="honor-title">نمایش عروسکی</h3>
+                    </div>
+                    <div class="honor-details">کلاس ۴۰۳ (مبینا ملتانی، مهلا فرخی، آناهید فروزنده، پرسون علیزاده، فاطمه
+                        بهارشاهی، حلما معزی‌فر، یکتا علی‌نژاد) | مربیان: خانم رضوی و خانم شافعی</div>
+                </div>
+                <div class="honor-card">
+                    <div>
+                        <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                        <h3 class="honor-title">سرود گروهی</h3>
+                    </div>
+                    <div class="honor-details">دانش‌آموزان کلاس ۵۰۱ | مربی: سرکار خانم محمدی</div>
+                </div>
+                <div class="honor-card">
+                    <div>
+                        <span class="rank-badge rank-3"><i class="fa-solid fa-medal"></i> رتبه سوم</span>
+                        <h3 class="honor-title">نمایش صحنه‌ای</h3>
+                    </div>
+                    <div class="honor-details">رونیکا دهجو، یسنا خسروی، زهرا رضایی، بهار براتی، مبینا مقیمی، ریحانه
+                        طحان، کوثر محمدپور، یکتا علی‌نژاد</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ۵. جشنواره فرهنگی هنری امید فردا (انفرادی) -->
+        <div class="section-box">
+            <div class="section-header">
+                <i class="fa-solid fa-palette" style="color: #EC4899;"></i>
+                <h2>جشنواره امید فردا - رشته‌های انفرادی</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">مداد رنگی</h3>
+                    <div class="honor-details">حسنا جلالیان</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">گواش</h3>
+                    <div class="honor-details">سوگند عباس‌پور</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">طراحی ذغال</h3>
+                    <div class="honor-details">فاطمه حسینی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">پاستل</h3>
+                    <div class="honor-details">فاطمه زهرا سرزهی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">عکاسی</h3>
+                    <div class="honor-details">فرزانه خسروی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">گواش</h3>
+                    <div class="honor-details">بیتا اکبری</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">آبرنگ</h3>
+                    <div class="honor-details">ریحانه طحان</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">عکاسی</h3>
+                    <div class="honor-details">یاسمن خسروی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">داستان‌نویسی</h3>
+                    <div class="honor-details">غزل حیدری</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-3"><i class="fa-solid fa-medal"></i> رتبه سوم</span>
+                    <h3 class="honor-title">گواش</h3>
+                    <div class="honor-details">پرسون علیزاده</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-3"><i class="fa-solid fa-medal"></i> رتبه سوم</span>
+                    <h3 class="honor-title">آب مرکب</h3>
+                    <div class="honor-details">سوگند عباس‌پور</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-3"><i class="fa-solid fa-medal"></i> رتبه سوم</span>
+                    <h3 class="honor-title">نقالی (هنرهای نمایشی)</h3>
+                    <div class="honor-details">صبا صیامی</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ۶. سایر جشنواره‌های علمی و پژوهشی -->
+        <div class="section-box">
+            <div class="section-header">
+                <i class="fa-solid fa-flask" style="color: #F59E0B;"></i>
+                <h2>سایر جشنواره‌های علمی، پژوهشی و گوهر فاطمی</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول استانی</span>
+                    <h3 class="honor-title">طرح جابربن حیان (محور طبقه بندی)</h3>
+                    <div class="honor-details">مشکات مرادی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-special"><i class="fa-solid fa-award"></i> رتبه برتر شهرستان</span>
+                    <h3 class="honor-title">طرح جابربن حیان (طراحی و ساخت)</h3>
+                    <div class="honor-details">نرگس سادات حسینی و یسنا کمیلی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-special"><i class="fa-solid fa-award"></i> رتبه برتر شهرستان</span>
+                    <h3 class="honor-title">طرح جابربن حیان (محور تحقیق)</h3>
+                    <div class="honor-details">المیرا سبزه کار، سلاله زنوکی و کیمیا کاظمی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">جشنواره گوهر فاطمی (تئاتر صحنه‌ای)</h3>
+                    <div class="honor-details">مربی: خانم سعادت | دانش‌آموزان: محیا قربانی، مطهره کلاته بجدی، یاسمن
+                        صمدیان، بهار باقری، سیده ساجده موسوی، سیده زهرا قطبانی، مرسانا صیامی، فاطمه عزیزی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-special"><i class="fa-solid fa-award"></i> رتبه برگزیده شهرستان</span>
+                    <h3 class="honor-title">جشنواره تئاتر درسی</h3>
+                    <div class="honor-details">دانش‌آموزان کلاس ۶۰۴ | مربی: سرکار خانم خیاط</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم شهرستان</span>
+                    <h3 class="honor-title">جشنواره همصدا</h3>
+                    <div class="honor-details">دانش‌آموزان کلاس ۴۰۳ | مربی: سرکار خانم شافعی</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-1"><i class="fa-solid fa-medal"></i> رتبه اول</span>
+                    <h3 class="honor-title">مسابقه پدافند غیرعامل (نقاشی)</h3>
+                    <div class="honor-details">حسنا جلالیان</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-2"><i class="fa-solid fa-medal"></i> رتبه دوم</span>
+                    <h3 class="honor-title">مسابقه پدافند غیرعامل (نقاشی)</h3>
+                    <div class="honor-details">فاطمه تسنیم اصغری</div>
+                </div>
+                <div class="honor-card">
+                    <span class="rank-badge rank-special"><i class="fa-solid fa-award"></i> رتبه برتر</span>
+                    <h3 class="honor-title">پویش روایت من از معلمم</h3>
+                    <div class="honor-details">مبینا قسط‌چی</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
